@@ -1,0 +1,147 @@
+
+body {
+  padding-top: 70px;   /* evita que el contenido quede escondido detrás del menú */
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+/* -------- MENÚ -------- */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  background:skyblue;
+  position: fixed;     /* 👈 esto lo fija */
+  top: 0;              /* lo deja pegado arriba */
+  left: 0;
+  width: 100%;         /* ocupa todo el ancho */
+  z-index: 1000;       /* para que quede encima */
+}
+
+.menu a {
+  color: black;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 25px; /* AUMENTA LA LETRA */
+}
+.menu a:hover {
+  color: red;  /* color cuando pasas el mouse */
+}
+
+
+/* -------- HERO -------- */
+.hero {
+  position: relative;
+}
+
+.hero img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  color: white;
+}
+
+/* -------- SECCIONES -------- */
+.intro, .wrap, .contacto, .blog, .galeria {
+  padding: 40px;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+/* -------- TARJETAS -------- */
+.tarjetas {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 300px;
+  background: #eee;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* -------- GALERÍA -------- */
+.grid-galeria {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.grid-galeria img {
+  width: 220px;
+  border-radius: 8px;
+}
+
+/* -------- BLOG -------- */
+.post {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.post img {
+  width: 150px;
+  border-radius: 10px;
+}
+
+/* -------- CONTACTO -------- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+}
+
+form input, form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #666;
+}
+
+form button {
+  padding: 10px;
+  background: #222;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* -------- FOOTER -------- */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+body {
+  padding-bottom: 60px; /* Altura del footer */
+}
